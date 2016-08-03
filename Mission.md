@@ -5,6 +5,8 @@ A mission is structured in serveral parts.
 ## Prerequisites
 
 It is important to know if a mission is accessible to a player or not, and in which condition
+* Another mission
+* Reputation level
 
 
 ## Where to have it
